@@ -1,0 +1,22 @@
+{
+  "name": "wechat-standalone-sender",
+  "version": "1.0.0",
+  "description": "A standalone WeChat message sender using the iLink protocol.",
+  "main": "index.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "wechat",
+    "weixin",
+    "ilink",
+    "sender",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
